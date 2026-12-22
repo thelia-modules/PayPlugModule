@@ -5,7 +5,7 @@
   "require": {
     "thelia/installer": "^1.6",
     "payplug/payplug-php": "^3.2",
-    "giggsey/libphonenumber-for-php": "^8.12"
+    "giggsey/libphonenumber-for-php": "^8.12 || ^9.0.46"
   },
   "extra": {
     "installer-name": "PayPlugModule"
